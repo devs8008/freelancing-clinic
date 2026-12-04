@@ -1,0 +1,21 @@
+# Local agent skills, verification screenshots, and build metadata (not needed for deployment)
+.agents/
+.hallmark/
+**/.hallmark/
+skills-lock.json
+
+# Dependencies and logs
+node_modules/
+*.log
+npm-debug.log*
+
+# Environment and secrets
+.env
+.env.*
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
